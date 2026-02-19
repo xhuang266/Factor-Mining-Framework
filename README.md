@@ -1,7 +1,7 @@
 # Factor Mining Framework and Evaluation
 
 ## Overview
-This project implements a complete quantitative research pipeline for mining, combining, and evaluating alpha factors. It covers the entire lifecycle from data simulation and feature engineering to machine learning optimization (Elastic Net) and rigorous performance testing (Quantile Backtesting, IC Analysis, and Factor Decay).
+The framework implements a quantitative research pipeline for mining, combining, and evaluating alpha factors. It covers the lifecycle from data simulation and feature engineering to machine learning optimization (Elastic Net) and performance testing (Quantile Backtesting, IC Analysis, and Factor Decay).
 
 ## Project Structure
 
@@ -33,4 +33,5 @@ This project implements a complete quantitative research pipeline for mining, co
 
 1. Install dependencies:
    ```bash
+
    pip install -r requirements.txt
