@@ -29,9 +29,4 @@ The framework implements a quantitative research pipeline for mining, combining,
 * **Monotonicity**: Ensuring that the top-ranked portfolio consistently outperforms the bottom-ranked portfolio.
 * **Rank IC**: Spearman correlation between the signal rank and future return rank.
 
-## How to Run
 
-1. Install dependencies:
-   ```bash
-
-   pip install -r requirements.txt
